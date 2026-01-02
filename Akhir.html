@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Akhir</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        footer {
+            background-color: #28a745;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        .thank-you {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        .social-links {
+            margin-bottom: 20px;
+        }
+        .social-links ul {
+            list-style: none;
+            padding: 0;
+        }
+        .social-links li {
+            margin-bottom: 10px;
+        }
+        .social-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .social-links a:hover {
+            color: #007bff;
+        }
+        .feedback-form {
+            max-width: 600px;
+            margin: 20px auto 0;
+            padding: 20px;
+            background-color: #333;
+            border-radius: 8px;
+        }
+        .feedback-form label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .feedback-form textarea {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        .feedback-form button {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .feedback-form button:hover {
+            background-color: #0056b3;
+        }
+        .creator-info {
+            margin-top: 20px;
+            font-size: 12px; /* Ukuran font kecil */
+        }
+    </style>
+</head>
+<body>
+    <footer>
+        <div class="thank-you">
+            <p>Terima Kasih Telah Berkunjung<br>Kami terbuka terhadap saran dan masukan Anda.</p>
+        </div>
+        
+        <div class="social-links">
+            <h3>Ikuti Kami</h3>
+            <ul>
+                <li><a href="https://instagram.com/nama_instagram" target="_blank">📷 Instagram: @andranmaulana3809</a></li>
+                <li><a href="https://twitter.com/nama_twitter" target="_blank">🐦 Twitter: @andran maulana</a></li>
+                <li><a href="https://tiktok.com/@nama_tiktok" target="_blank">🎵 TikTok: @Andran Maulana</a></li>
+            </ul>
+        </div>
+        
+        <div class="feedback-form">
+            <h3>Kritik & Saran</h3>
+            <p>Masukan Anda sangat membantu pengembangan website ini.</p>
+            <form id="feedbackForm">
+                <label for="feedback">Masukan Anda:</label>
+                <textarea id="feedback" name="feedback" rows="4" placeholder="Berikan kritik atau saran Anda..."></textarea>
+                <button type="submit">Kirim</button>
+            </form>
+        </div>
+        
+        <div class="creator-info">
+            <p>Footer: Andran Maulana</p>
+        </div>
+        <nav>
+          <a href="home.html">Back To Home</a>
+        </nav>
+    </footer>
+
+    <script>
+        document.getElementById('feedbackForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const feedback = document.getElementById('feedback').value;
+            if (feedback.trim() === '') {
+                alert('Masukan tidak boleh kosong!');
+                return;
+            }
+            // Simulasi pengiriman (ganti dengan logika backend jika diperlukan)
+            alert('Terima kasih atas masukan Anda: ' + feedback);
+            document.getElementById('feedback').value = '';
+        });
+    </script>
+</body>
+</html>
